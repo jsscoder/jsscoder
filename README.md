@@ -1,70 +1,158 @@
 <div align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cjgzYTBmdms4a24yczRsY201Nzlzd3FteTN0a2wycmlkNGxxYTdwMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mf4qECoTz8ZVK/giphy.webp" />
+  <img src="https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cjgzYTBmdms4a24yczRsY201Nzlzd3FteTN0a2wycmlkNGxxYTdwMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mf4qECoTz8ZVK/giphy.webp" width="100%" />
 
-  <h1>Omkar Goje <span style="font-size: 0.6em; color: #8b949e;">(@jsscoder)</span></h1>
+  # Omkar Goje
+  ### AI/ML Engineer | Computer Vision • GeoAI • Agentic AI
 
-  <h3>ML Engineer • Backend Systems</h3>
+  Building intelligent systems that bridge machine learning research and production engineering.
 
-  <p>
-    I build scalable backend systems and production-ready ML pipelines.<br/>
-    Focused on performance, reliability, and real-world constraints.
-  </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/omkar-goje-a13b56207/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="mailto:asomkarsuper@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-  </p>
+  <a href="https://www.linkedin.com/in/omkar-goje-a13b56207/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  <a href="mailto:asomkarsuper@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/jsscoder"><img src="https://img.shields.io/badge/GitHub-jsscoder-181717?style=for-the-badge&logo=github" /></a>
 </div>
 
 ---
 
-## ⚡ Tech Stack
+## About
 
-**Backend & APIs**
-- Node.js, FastAPI
-- REST APIs, validation, authentication, error handling
+I engineer intelligent systems across Computer Vision, Geospatial AI, Generative AI and backend infrastructure.
 
-**Databases & Infrastructure**
-- PostgreSQL, MongoDB
-- Docker, Linux
+My work focuses on taking models beyond experimentation — building complete pipelines, optimizing inference, designing retrieval systems and developing reliable APIs for real-world applications.
 
-**ML Systems**
-- PyTorch (training + inference)
-- RAG pipelines, vector search (FAISS)
-- Model serving with FastAPI
+Currently exploring:
+- 3D Computer Vision, SLAM and Gaussian Splatting
+- Agentic AI and multimodal retrieval
+- High-performance ML inference
+- Backend architecture and distributed systems
 
 ---
 
-## 🔭 What I’m Working On
-- Designing clean, testable backend systems  
-- Learning performance, concurrency & system design fundamentals  
-- Building production-ready ML inference pipelines  
+## Tech Stack
+
+**AI / Machine Learning**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" />
+</p>
+
+PyTorch · SAM 2 · TorchGeo · U-Net · ConvNeXt · SegFormer · ViT · LSTM · Scikit-learn
+
+**Generative AI & Retrieval**
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi" />
+</p>
+
+LangGraph · LangChain · RAG · FAISS · Embeddings · Vector Search · Hugging Face · OpenAI API
+
+**Backend & Infrastructure**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,typescript,nodejs,fastapi,postgres,mongodb,docker,linux,aws,git" />
+</p>
+
+FastAPI · REST APIs · PostgreSQL · MongoDB · Docker · Linux · AWS · ONNX Runtime · CI/CD
+
+**Geospatial Engineering**
+
+GeoPandas · Rasterio · Shapely · PyProj · OSMnx · Folium · GeoJSON · Satellite Imagery
 
 ---
 
-## 💼 Experience
+## Professional Experience
 
-**ML Engineer Intern — BISAG-N (Govt. of India)**  
-- Built geospatial ML pipelines on real-world datasets  
-- Worked on backend services for data processing & APIs  
-- Focused on reliability and scalable system design  
+### Computer Vision Engineer — Aagento Systems
+*September 2026 – Present*
+
+- Built an end-to-end GeoAI semantic segmentation pipeline using PyTorch, SAM 2 and TorchGeo.
+- Converted KML/KMZ alignments into pixel-verified WGS84 GeoJSON polygons.
+- Combined OSM and Microsoft vector priors with SAM 2 pixel snapping, achieving **84.5% road coverage** on 0.32 m imagery.
+- Optimized ONNX FP16 sliding-window inference with Gaussian blending.
+- Automated chainage, perpendicular offsets and Right-of-Way encroachment detection.
+- Validated GIS workflows with 35+ unit and parity tests.
+
+### AI/ML Engineer Trainee (GenAI) — Aigcent Technologies
+*March 2026 – August 2026*
+
+- Developed stateful LangGraph agent workflows with conditional routing and tool calling.
+- Integrated AWS Athena for federated data querying.
+- Built RAG pipelines using LLMs and vector databases.
+- Developed LSTM time-series models on AWS SageMaker.
+- Worked with Vision Transformers for image classification.
+
+### AI/ML Engineer Intern — BISAG-N
+*August 2025 – October 2025*
+
+- Developed deep learning pipelines for 50,000+ satellite images.
+- Achieved **0.81 IoU and 0.87 Dice** using U-Net semantic segmentation.
+- Reduced preprocessing time by 35% and training time by 40%.
+- Deployed FastAPI inference services.
 
 ---
 
-## 🚀 Projects (Highlights)
-- **RAG Chatbot (Streaming)**  
-  Retrieval-Augmented Generation system using FAISS + FLAN-T5 with Streamlit UI  
+## Featured Projects
 
-- **ML Inference API**  
-  FastAPI-based service for serving trained models with low latency  
+### 01. RecallOS
+**Local AI Screen Memory & Hybrid Search Engine**
+
+`Python` `FastAPI` `Tauri 2` `React` `TypeScript` `SQLite` `ONNX Runtime`
+
+- Hybrid retrieval using FTS5 BM25 and 384-dimensional BGE embeddings.
+- Reciprocal Rank Fusion with recency decay.
+- MiniLM ONNX reranking.
+- Asynchronous OCR and embedding pipelines.
+- Privacy-aware local screen capture and search.
+
+**Benchmarks**
+
+| Metric | Result |
+|---|---:|
+| Recall@5 | 93.8% |
+| MRR@10 | 0.826 |
+| p50 latency | 65.2 ms |
+| p95 latency | 79.3 ms |
+| Automated tests | 73 |
+
+### 02. Agentic Energy
+**Oil Well Anomaly Detection System**
+
+`Python` `FastAPI` `LangGraph` `PCA` `LSTM` `GitHub Actions`
+
+- Hybrid PCA–LSTM anomaly detection.
+- Statistical and sequential anomaly scoring.
+- LangGraph review agent for LLM output validation.
+- Security hardening of a 12,700-line FastAPI codebase.
+- Fixed SQL injection and cross-tenant data leakage.
+- Automated CI/CD using Ruff, Bandit and pytest.
 
 ---
 
-## 🧠 Engineering Principles
-- Clarity > Cleverness  
-- Fundamentals > Frameworks  
-- Systems > Shortcuts  
+## Engineering Interests
+
+- 3D Computer Vision, SLAM & Gaussian Splatting
+- Geospatial AI & Remote Sensing
+- Agentic AI & Multimodal Systems
+- Distributed Systems & Backend Architecture
+- GPU Computing & Model Optimization
+- Search Engines & Retrieval Systems
+
+---
+
+## Engineering Principles
+
+- Build systems, not just models.
+- Fundamentals over frameworks.
+- Measure performance, don't assume it.
+- Reliability is a feature.
+- Optimize for real-world constraints.
+
+---
+
+<div align="center">
+
+  ### Let's build something meaningful.
+
+  <img src="https://github-readme-stats.vercel.app/api?username=jsscoder&show_icons=true&theme=github_dark&hide_border=true" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jsscoder&layout=compact&theme=github_dark&hide_border=true" />
+
+  <img src="https://komarev.com/ghpvc/?username=jsscoder&style=flat-square&color=blue" />
+
+</div>
